@@ -1,45 +1,66 @@
-![logo](https://github.com/kkmahajan/kkmahajan/blob/main/QA_Banner1.png)
+![Quality engineering banner](https://github.com/kkmahajan/kkmahajan/blob/main/QA_Banner1.png)
 
-<h3 align="left">| Quality Engineering Analyst | Generative AI Enthusiast | Software Testing | Manual Testing | API Testing | EDI Testing | QA | Karate |Rest Assured | Selenium | Postman | API Automation | CICD | Jenkins | Mobile Application Testing | Tablet Application Testing |</h3>
+# Hi, I'm Kaustubh Mahajan
 
-Seasoned Test Analyst with 4+ experience in designing and implementing quality assurance tests. Evaluated test objectives to develop and implement test procedures optimized for relevant results. Reported on test results and suggested interpretations relevant to product applications and further test development. Oriented towards streamlining testing and reporting processes to lower costs and optimize production efficiency. Currently working as a lead for a team of seven members 
+**Quality Engineering · API, Mobile & Web Automation · AI-Assisted Development and Testing**
 
-Resume Link - https://github.com/kkmahajan/kkmahajan/blob/main/Kaustubh_Mahajan_Resume.pdf
+Based in Pune, India, with **6+ years of experience** in software quality engineering since December 2019. I currently work at **Chamberlain Group Pune Innovation Centre (CPIC)**, testing products across **IoT, home security, cameras and access control**.
 
-## 🛠️ Technologies & Tools
+I build and maintain automation for APIs, mobile apps and web applications, support production releases, and use AI to simplify repetitive engineering work.
 
-- **Software Testing :** Web Application UI/Functional/Manual Testing, Mobile Application Testing, Tablet Application Testing
-- **Automation Testing :** Selenium with Java, Cucumber, TestNG, JUnit, Extent-reports.
-- **API Testing:** Postman (Manual), REST Assured(Automation), 
-- **Languages:** Java (Moderate), Python (Learning)
-- **CI/CD:** Jenkins, GitHub
-- **Version Control:** Git, GitHub
-- **Databases:** MySQL, NoSQL - Marklogic Database
-- **IDEs for Java:** IntelliJ, Eclipse, 
-- **IDEs for Python:** PyCharm, Jupyter Notebook, Spyder
-- **Operating Systems:** Windows, Linux, Mac
+[LinkedIn](https://www.linkedin.com/in/kkmahajan1911/) · [Email](mailto:kstbhmahajan@gmail.com) · [Projects](https://github.com/kkmahajan?tab=repositories) · [Resume](https://github.com/kkmahajan/kkmahajan/blob/main/Kaustubh_Mahajan_Resume.pdf)
 
+## What I work on
 
-<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
+- **API automation:** Develop and maintain tests using Karate, with experience in REST Assured, Postman and Swagger.
+- **Mobile automation:** Test mobile applications and automate UI flows using WebdriverIO (WDIO) with LambdaTest.
+- **Web automation:** Test web applications using Playwright and TypeScript, alongside experience with Selenium, Java and Cucumber.
+- **AI-assisted engineering:** Use Cursor and Claude for development, test creation and repetitive task automation.
+- **Internal tools:** Build reporting automations and work on an internal test management and reporting tool intended to reduce external tooling costs.
+- **Automation framework development:** Support a native automation framework designed to work autonomously after requirements gathering, covering test creation and execution through release within an Agile process.
+- **Production release support:** Manage backend, API and microservices test execution during deployments and verify tests in production.
 
-- 🔭 I’m currently working on **Karate Framework Using Maven for API Testing**
+## Technologies and tools
 
-- 🌱 I’m currently learning **Selenium for effective and clean UI Automation**
+| Area | Technologies and experience |
+| --- | --- |
+| API testing | Karate, REST Assured, Postman, Swagger |
+| Mobile testing | WebdriverIO (WDIO), LambdaTest, mobile and tablet application testing |
+| Web testing | Playwright, TypeScript, Selenium WebDriver |
+| Test frameworks | Cucumber, BDD, TestNG, JUnit |
+| Languages | Java, TypeScript, SQL, Python |
+| AI tools | Cursor, Claude |
+| Build and delivery | Maven, Gradle, Jenkins, Git, GitHub |
+| Databases | MySQL, MarkLogic (NoSQL) |
+| Test management | Jira, Version One, MantisBT, test planning and defect tracking |
+| Ways of working | Agile, Scrum, functional, regression, sanity and database testing |
 
-- 👨‍💻 All of my projects are available at [https://github.com/kkmahajan](https://github.com/kkmahajan)
+## Professional journey
 
-- 💬 Ask me about **API Testing, Postman, Rest Assured, TestNG**
+| Period | Organization | Context |
+| --- | --- | --- |
+| November 2025 – Present | Chamberlain Group Pune Innovation Centre (CPIC) | Direct employment in Pune |
+| April 2025 – October 2025 | R Systems | Assigned to CPIC before moving to direct payroll |
+| August 2022 – April 2025 | Infosys | Quality Engineering Analyst |
+| December 2019 – August 2022 | Network Components Pvt Ltd | Junior QA Engineer |
 
-- 📫 How to reach me **kstbhmahajan@gmail.com**
+## Project spotlight
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/kkmahajan1911" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kkmahajan1911" height="30" width="40" /></a>
-<a href="https://instagram.com/kkmahajan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="kkmahajan" height="30" width="40" /></a>
-<a href="https://dribbble.com/kkmahajan1911" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="kkmahajan1911" height="30" width="40" /></a>
-</p>
+### [IntelliJJavaSQL](https://github.com/kkmahajan/IntelliJJavaSQL)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.sketch.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sketchapp/sketchapp-icon.svg" alt="sketch" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+My testing repository, where I work on API, UI and database testing, automation frameworks, CI execution and test reporting.
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=kkmahajan&show_icons=true&locale=en&layout=compact" alt="kkmahajan" /></p>
+[Explore my repositories →](https://github.com/kkmahajan?tab=repositories)
+
+## Education and certification
+
+**Master of Engineering in Computer Engineering**  
+Maharashtra Institute of Technology, Pune · Savitribai Phule Pune University
+
+**Infosys Global Agile Certification**
+
+## Connect
+
+Happy to discuss API testing, mobile and web automation, test reporting, and practical uses of AI in quality engineering.
+
+[LinkedIn](https://www.linkedin.com/in/kkmahajan1911/) · [Email](mailto:kstbhmahajan@gmail.com) · [Instagram](https://instagram.com/kkmahajan) · [Dribbble](https://dribbble.com/kkmahajan1911)
