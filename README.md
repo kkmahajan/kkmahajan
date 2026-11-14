@@ -1,5 +1,3 @@
-![Quality engineering banner](https://github.com/kkmahajan/kkmahajan/blob/main/QA_Banner1.png)
-
 # Hi, I'm Kaustubh Mahajan
 
 **Quality Engineering · API, Mobile & Web Automation · AI-Assisted Development and Testing**
