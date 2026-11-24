@@ -1,64 +1,92 @@
-# Hi, I'm Kaustubh Mahajan
+# Hi, I'm Kaustubh Mahajan 👋
 
-**Quality Engineering · API, Mobile & Web Automation · AI-Assisted Development and Testing**
+**Quality Engineer | SDET | API, Mobile & Web Automation | AI-Assisted Quality Engineering**
 
-Based in Pune, India, with **6+ years of experience** in software quality engineering since December 2019. I currently work at **Chamberlain Group Pune Innovation Centre (CPIC)**, testing products across **IoT, home security, cameras and access control**.
+I’m a Pune-based Quality Engineer with **6+ years of experience** building and supporting software quality across **API, mobile, web and backend systems**. I enjoy turning complex workflows into reliable automation, improving feedback from CI, and using AI-assisted engineering to remove repetitive work.
 
-I build and maintain automation for APIs, mobile apps and web applications, support production releases, and use AI to simplify repetitive engineering work.
+My current domain experience includes **IoT, home security, cameras and access control**. I work across the delivery lifecycle—from understanding requirements and designing test coverage to automation, release support and production verification.
 
-[LinkedIn](https://www.linkedin.com/in/kkmahajan1911/) · [Email](mailto:kstbhmahajan@gmail.com) · [Projects](https://github.com/kkmahajan?tab=repositories) · [Resume](https://github.com/kkmahajan/kkmahajan/blob/main/Kaustubh_Mahajan_Resume.pdf)
+[LinkedIn](https://www.linkedin.com/in/kkmahajan1911/) · [Email](mailto:kstbhmahajan@gmail.com) · [GitHub Projects](https://github.com/kkmahajan?tab=repositories) · [Resume (PDF)](Kaustubh_Mahajan_Resume.pdf)
 
-## What I work on
+---
 
-- **API automation:** Develop and maintain tests using Karate, with experience in REST Assured, Postman and Swagger.
-- **Mobile automation:** Test mobile applications and automate UI flows using WebdriverIO (WDIO) with LambdaTest.
-- **Web automation:** Test web applications using Playwright and TypeScript, alongside experience with Selenium, Java and Cucumber.
-- **AI-assisted engineering:** Use Cursor and Claude for development, test creation and repetitive task automation.
-- **Internal tools:** Build reporting automations and work on an internal test management and reporting tool intended to reduce external tooling costs.
-- **Automation framework development:** Support a native automation framework designed to work autonomously after requirements gathering, covering test creation and execution through release within an Agile process.
-- **Production release support:** Manage backend, API and microservices test execution during deployments and verify tests in production.
+## What I do
 
-## Technologies and tools
+- **API & backend quality:** Design and maintain API automation using Karate; work with REST Assured, Postman, Swagger and microservices testing.
+- **Mobile automation:** Build and execute mobile UI automation with WebdriverIO (WDIO) and LambdaTest.
+- **Web automation:** Develop browser automation with Playwright and TypeScript; also work with Selenium, Java and Cucumber/BDD.
+- **Framework engineering:** Build reusable automation capabilities, improve test architecture and support automation from requirements through execution and release.
+- **CI, reporting & release confidence:** Improve test feedback, reporting and production verification for backend, API and microservices deployments.
+- **AI-assisted engineering:** Use Cursor and Claude to accelerate development, test design and repetitive engineering tasks; explore practical agentic workflows.
+- **Internal quality tools:** Develop reporting automations and contribute to an internal test management/reporting solution aimed at reducing dependence on external tools.
 
-| Area | Technologies and experience |
-| --- | --- |
-| API testing | Karate, REST Assured, Postman, Swagger |
-| Mobile testing | WebdriverIO (WDIO), LambdaTest, mobile and tablet application testing |
-| Web testing | Playwright, TypeScript, Selenium WebDriver |
-| Test frameworks | Cucumber, BDD, TestNG, JUnit |
-| Languages | Java, TypeScript, SQL, Python |
-| AI tools | Cursor, Claude |
-| Build and delivery | Maven, Gradle, Jenkins, Git, GitHub |
-| Databases | MySQL, MarkLogic (NoSQL) |
-| Test management | Jira, Version One, MantisBT, test planning and defect tracking |
-| Ways of working | Agile, Scrum, functional, regression, sanity and database testing |
+## Selected work
 
-## Professional journey
+### Java Multi-Module Test Automation Framework
+[Repository: IntelliJJavaSQL](https://github.com/kkmahajan/IntelliJJavaSQL/tree/feature/multi-module-test-framework) · [Live test dashboard](https://kkmahajan.github.io/IntelliJJavaSQL/) · [Allure report](https://kkmahajan.github.io/IntelliJJavaSQL/allure/) · [Extent report](https://kkmahajan.github.io/IntelliJJavaSQL/extent/)
 
-| Period | Organization | Context |
-| --- | --- | --- |
-| November 2025 – Present | Chamberlain Group Pune Innovation Centre (CPIC) | Direct employment in Pune |
-| April 2025 – October 2025 | R Systems | Assigned to CPIC before moving to direct payroll |
+A hands-on framework and sample Service Desk application demonstrating:
+- Java and Maven multi-module architecture.
+- JUnit 5 and Mockito unit testing.
+- REST Assured API tests, JSON Schema validation and WireMock.
+- Selenium UI automation using Page Objects.
+- Playwright browser automation with Cucumber BDD.
+- Allure and Extent execution reporting, plus a searchable dashboard with UI, API, Selenium and Playwright filters.
+- GitHub Actions CI and GitHub Pages report publishing.
+
+The project is developed on the `feature/multi-module-test-framework` branch. The linked dashboard shows the latest successfully published run.
+
+### Python & data analysis
+[python_charm](https://github.com/kkmahajan/python_charm)
+
+Python-based experimentation, including a Nifty 100 ranking framework notebook.
+
+---
+
+## Technology toolkit
+
+| Area | Tools and technologies |
+|---|---|
+| API & service testing | Karate, REST Assured, Postman, Swagger |
+| Mobile automation | WebdriverIO (WDIO), LambdaTest |
+| Web automation | Playwright, TypeScript, Selenium WebDriver |
+| BDD & test frameworks | Cucumber, Gherkin, JUnit 5, TestNG |
+| Languages | Java, TypeScript, Python, SQL |
+| AI-assisted development | Cursor, Claude |
+| Build, CI & version control | Maven, Gradle, Jenkins, Git, GitHub Actions |
+| Data | MySQL, MarkLogic (NoSQL) |
+| Quality practices | Test strategy, functional, integration, regression, release and production verification |
+| Collaboration | Agile, Scrum, Jira, test planning and defect management |
+
+## Professional experience
+
+| Period | Organization | Role / context |
+|---|---|---|
+| November 2025 – Present | Chamberlain Group Pune Innovation Centre (CPIC) | Direct employment; Quality Engineering |
+| April 2025 – October 2025 | R Systems | Assigned to CPIC |
 | August 2022 – April 2025 | Infosys | Quality Engineering Analyst |
-| December 2019 – August 2022 | Network Components Pvt Ltd | Junior QA Engineer |
+| December 2019 – August 2022 | Network Components Pvt. Ltd. | Junior QA Engineer |
 
-## Project spotlight
+**Product domain:** IoT · Home Security · Cameras · Access Control
 
-### [IntelliJJavaSQL](https://github.com/kkmahajan/IntelliJJavaSQL)
+## Education & certification
 
-My testing repository, where I work on API, UI and database testing, automation frameworks, CI execution and test reporting.
-
-[Explore my repositories →](https://github.com/kkmahajan?tab=repositories)
-
-## Education and certification
-
-**Master of Engineering in Computer Engineering**  
+**Master of Engineering – Computer Engineering**  
 Maharashtra Institute of Technology, Pune · Savitribai Phule Pune University
 
 **Infosys Global Agile Certification**
 
-## Connect
+## What I'm interested in
 
-Happy to discuss API testing, mobile and web automation, test reporting, and practical uses of AI in quality engineering.
+- Scalable, maintainable test automation architecture.
+- Quality engineering across API, mobile, web and distributed systems.
+- CI/CD quality gates and actionable test reporting.
+- AI-assisted test engineering and agentic workflows.
+- Reducing repetitive work through useful developer and QA tooling.
 
-[LinkedIn](https://www.linkedin.com/in/kkmahajan1911/) · [Email](mailto:kstbhmahajan@gmail.com) · [Instagram](https://instagram.com/kkmahajan) · [Dribbble](https://dribbble.com/kkmahajan1911)
+## Let's connect
+
+I’m happy to connect about Quality Engineering, SDET practices, automation architecture, test reporting and practical applications of AI in software testing.
+
+[LinkedIn](https://www.linkedin.com/in/kkmahajan1911/) · [Email](mailto:kstbhmahajan@gmail.com) · [GitHub](https://github.com/kkmahajan)
+
