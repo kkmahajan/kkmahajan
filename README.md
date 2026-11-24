@@ -63,7 +63,7 @@ Python-based experimentation, including a Nifty 100 ranking framework notebook.
 | Period | Organization | Role / context |
 |---|---|---|
 | November 2025 – Present | Chamberlain Group Pune Innovation Centre (CPIC) | Sotware Test Automation Engineer 3 |
-| April 2025 – October 2025 | R Systems | Assigned to CPIC |
+| April 2025 – October 2025 | R Systems | Lead Engineer - Testing (Assigned to CPIC) |
 | August 2022 – April 2025 | Infosys | Quality Engineering Analyst |
 | December 2019 – August 2022 | Network Components Pvt. Ltd. | Junior QA Engineer |
 
