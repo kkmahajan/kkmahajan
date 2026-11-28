@@ -23,7 +23,7 @@ My current domain experience includes **IoT, home security, cameras and access c
 ## Selected work
 
 ### Java Multi-Module Test Automation Framework
-[Repository: IntelliJJavaSQL](https://github.com/kkmahajan/IntelliJJavaSQL/tree/feature/multi-module-test-framework) · [Live test dashboard](https://kkmahajan.github.io/IntelliJJavaSQL/) · [Allure report](https://kkmahajan.github.io/IntelliJJavaSQL/allure/) · [Extent report](https://kkmahajan.github.io/IntelliJJavaSQL/extent/)
+[Repository: Quality Engineering Framework](https://github.com/kkmahajan/quality-engineering-framework/tree/feature/multi-module-test-framework) · [Live test dashboard](https://kkmahajan.github.io/quality-engineering-framework/) · [Allure report](https://kkmahajan.github.io/quality-engineering-framework/allure/) · [Extent report](https://kkmahajan.github.io/quality-engineering-framework/extent/)
 
 A hands-on framework and sample Service Desk application demonstrating:
 - Java and Maven multi-module architecture.
