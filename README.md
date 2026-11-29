@@ -6,7 +6,7 @@ I’m a Pune-based Quality Engineer with **6+ years of experience** building and
 
 My current domain experience includes **IoT, home security, cameras and access control**. I work across the delivery lifecycle—from understanding requirements and designing test coverage to automation, release support and production verification.
 
-[LinkedIn](https://www.linkedin.com/in/kkmahajan1911/) · [Email](mailto:kstbhmahajan@gmail.com) · [GitHub Projects](https://github.com/kkmahajan?tab=repositories) · [Resume (PDF)](Kaustubh_Mahajan_Resume.pdf)
+[LinkedIn](https://www.linkedin.com/in/kkmahajan1911/) · [Email](mailto:kstbhmahajan@gmail.com) · [GitHub Projects](https://github.com/kkmahajan?tab=repositories) · [Resume (PDF)](Kaustubh_Mahajan_Resume_2026_MS.pdf)
 
 ---
 
